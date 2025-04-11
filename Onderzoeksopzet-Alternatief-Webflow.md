@@ -14,6 +14,4 @@ Hoewel ik zelf meer ervaring heb met SvelteKit, is dat niet de reden waarom ik d
 <li>Schaalbaar en flexibel is voor een meertalige contentstructuur (zoals NL, BE, DE, FR)
 <li>En een moderne developer experience biedt die efficiëntie en onderhoudbaarheid ten goede komt
 
-Het feit dat ik ervaring heb met SvelteKit is handig in de uitvoering, maar niet leidend geweest in de afweging. De keuze is gemaakt op basis van wat ik objectief zie als de beste match met de ambitie en architectuur van Cosmetique Totale.
-
 
