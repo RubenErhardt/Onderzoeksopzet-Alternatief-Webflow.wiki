@@ -20,6 +20,43 @@ Denk aan beperkte controle over de code, geen volledige toegang tot routing of S
 
 Met SvelteKit heb je volledige vrijheid in het opzetten van je front-end, inclusief performance-optimalisatie, routing, API-koppelingen en meertalige ondersteuning. Hierdoor is Webflow als front-end tool in deze context eigenlijk overbodig geworden.
 
-Wat wel interessant blijft, is het CMS-gedeelte van Webflow. Dit kan gebruikt worden als contentbron voor SvelteKit, via de headless Webflow CMS API. Zo profiteer je van het gebruiksvriendelijke beheer voor content editors, terwijl je de volledige controle over de front-end behoudt. Ik zal hier een demonstratie van geven:
+Wat wel interessant blijft, is het CMS-gedeelte van Webflow. Dit kan gebruikt worden als contentbron voor SvelteKit, via de headless Webflow CMS API. Zo profiteer je van het gebruiksvriendelijke beheer voor content editors, terwijl je de volledige controle over de front-end behoudt. Ik zal hier een demonstratie van geven.
+
+## WEBFLOW API
+https://developers.webflow.com/data/reference/cms/collections/list
+https://developers.webflow.com/v2.0.0-beta/data/docs/custom-code
+
+```
+import { WEBFLOW_TOKEN } from '$env/static/private';
+
+export async function GET() {
+  const siteId = '67a4cf8232a339cfcb788e7f'; // ← oude site ID
+const collectionId = '67bf02f91ea1c640b5425abd'; // ← oude collectie ID
+
+  const url = `https://api.webflow.com/v2/collections/${collectionId}/items`;
+
+  const res = await fetch(url, {
+    headers: {
+      Authorization: `Bearer ${WEBFLOW_TOKEN}`,
+      Accept: 'application/json',
+    }
+  });
+
+  if (!res.ok) {
+    const errorText = await res.text();
+    return new Response(`Fout bij ophalen items: ${res.status} – ${errorText}`, {
+      status: res.status
+    });
+  }
+
+  const data = await res.json();
+  return new Response(JSON.stringify(data), {
+    headers: { 'Content-Type': 'application/json' }
+  });
+}
+```
+
+![image](https://github.com/user-attachments/assets/81d9338f-b6c2-46ae-b2a8-099eac9b672d)
+
 
 
