@@ -16,7 +16,8 @@ Hoewel ik zelf meer ervaring heb met SvelteKit, is dat niet de reden waarom ik d
 
 ## Beperkingen
 Hoewel Webflow een krachtige visuele builder is, brengt het ook een aantal beperkingen met zich mee. 
-Denk aan beperkte controle over de code, geen volledige toegang tot routing of SEO-instellingen, en beperkingen bij het bouwen van interactieve of dynamische componenten.Met SvelteKit heb je volledige vrijheid in het opzetten van je front-end, inclusief performance-optimalisatie, routing, API-koppelingen en meertalige ondersteuning. Hierdoor is Webflow als front-end tool in deze context eigenlijk overbodig geworden.
+Denk aan beperkte controle over de code, geen volledige toegang tot routing of SEO-instellingen, en beperkingen bij het bouwen van interactieve of dynamische componenten. 
+Met SvelteKit heb je volledige vrijheid in het opzetten van je front-end, inclusief performance-optimalisatie, routing, API-koppelingen en meertalige ondersteuning. Hierdoor is Webflow als front-end tool in deze context eigenlijk overbodig geworden.
 Wat wel interessant blijft, is het CMS-gedeelte van Webflow. Dit kan gebruikt worden als contentbron voor SvelteKit, via de headless Webflow CMS API. Zo profiteer je van het gebruiksvriendelijke beheer voor content editors, terwijl je de volledige controle over de front-end behoudt. Ik zal hier een demonstratie van geven:
 
 
