@@ -30,8 +30,8 @@ https://developers.webflow.com/v2.0.0-beta/data/docs/custom-code
 import { WEBFLOW_TOKEN } from '$env/static/private';
 
 export async function GET() {
-  const siteId = '67a4cf8232a339cfcb788e7f'; // ← oude site ID
-const collectionId = '67bf02f91ea1c640b5425abd'; // ← oude collectie ID
+  const siteId = '67a4cf8232a339cfcb788e7f'; 
+const collectionId = '67bf02f91ea1c640b5425abd'; 
 
   const url = `https://api.webflow.com/v2/collections/${collectionId}/items`;
 
@@ -54,6 +54,7 @@ const collectionId = '67bf02f91ea1c640b5425abd'; // ← oude collectie ID
     headers: { 'Content-Type': 'application/json' }
   });
 }
+
 ```
 
 ![image](https://github.com/user-attachments/assets/81d9338f-b6c2-46ae-b2a8-099eac9b672d)
